@@ -1,0 +1,31 @@
+{
+  "mComplications": {
+    "mAodColor": "#8F000000",
+    "mComplicationConfigs": [
+      {
+        "mId": 1,
+        "mProviderMode": 23,
+        "mProviderId": 143,
+        "mChangeProviderEnabled": true
+      },
+      {
+        "mId": 2,
+        "mProviderMode": 24,
+        "mProviderId": 142,
+        "mChangeProviderEnabled": true
+      },
+      {
+        "mId": 3,
+        "mProviderMode": 3,
+        "mProviderId": 144,
+        "mChangeProviderEnabled": false
+      },
+      {
+        "mId": 4,
+        "mProviderMode": 3,
+        "mProviderId": 146,
+        "mChangeProviderEnabled": false
+      }
+    ]
+  }
+}
