@@ -1,0 +1,13 @@
+# Local APKs and extracted proprietary material
+*.apk
+*.apks
+*.aab
+*.dex
+*.odex
+*.vdex
+
+# Local analysis output
+analysis/
+extracted/
+decompiled/
+*.log
